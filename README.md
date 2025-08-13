@@ -28,4 +28,11 @@ This project simulates renting and returning cars, tracking customers, and calcu
 ---
 
 ## 📂 Project Structure
+CarRentalSystem/
+│
+├── com/carrentalproject/
+│ ├── Main.java
+│
+└── README.md
+
 
